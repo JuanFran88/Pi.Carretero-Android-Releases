@@ -1,10 +1,10 @@
 {
   "product": "Pi.Carretero",
   "component": "android",
-  "version": "1.8.0",
-  "versionCode": 8,
+  "version": "1.8.1",
+  "versionCode": 9,
   "channel": "stable",
-  "release_notes": "Mejoras:\n\n• Compatibilidad ampliada con servidores Linux ARM64 y x86_64.\n• Información ampliada del hardware y sensores de temperatura.\n• Monitorización de batería, alimentación, autonomía e historial.\n• Integración del router Vodafone DOCSIS Technicolor CGA6444VFES.\n• Información de la conexión HFC y canales DOCSIS.\n• Gestión NAT, DHCP, Wi-Fi, filtrado MAC y operaciones del router.\n• Separación y unificación de SSID en routers Vodafone compatibles.\n• Gestión de Band Steering según las capacidades del CPE.\n• Adaptación de los controles Wi-Fi al estado de Super WiFi.\n• Conservación de la integración Movistar/O2 MitraStar.",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Android-Releases/releases/download/v1.8.0-build8/pi-carretero-android-1.8.0-build8.apk",
-  "sha256": "21df6b84712b0062a153daec3292ded141be1b98b878738b726fe01d064cf580"
+  "release_notes": "Mejoras:\n\n• Incorporación de la información del certificado HTTPS del Vodafone RHG3006.\n• Consulta del titular, emisor y número de serie.\n• Información del periodo de validez y estado de vigencia.\n• Visualización de la huella digital SHA-256.\n• Consulta automática del certificado desde el apartado Información.\n• Actualización manual de la información del certificado.",
+  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Android-Releases/releases/download/v1.8.1-build9/pi-carretero-android-1.8.1-build9.apk",
+  "sha256": "326ebacc84755f8f763d15a841601a88dc49bdb7b2917d9125921fa1da1980c7"
 }
